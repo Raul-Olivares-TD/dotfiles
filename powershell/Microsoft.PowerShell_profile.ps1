@@ -30,9 +30,6 @@ function which ($command) {
     Get-Command $command | Select-Object -ExpandProperty Source
 }
 
-# Atajo teclado antigravity cli
-function agy { antigravity-cli $args }
-
 # Claude Personal
 function ccp {
     $env:CLAUDE_CONFIG_DIR = "$HOME\.claude_personal"
