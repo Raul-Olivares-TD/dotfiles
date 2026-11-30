@@ -7,6 +7,10 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "restore_on_startup": "none",
+  "cli_default_open_behavior": "new_window",
+  "agent_buffer_font_size": 14.0,
+  "agent_ui_font_size": 17.0,
   "window_title_format": "${projectName}${separator}${fileName}",
   "title_bar": {
     "show_branch_name": true,
@@ -34,11 +38,11 @@
     "date_format": "locale"
   },
   "markdown_preview": {
-    "font_family": "JetBrainsMono Nerd Font Mono"
+    "font_family": "ZedMono Nerd Font"
   },
   "ui_font_weight": 400.0,
-  "ui_font_family": "JetBrainsMono Nerd Font Mono",
-  "buffer_font_family": "JetBrainsMono Nerd Font Mono",
+  "ui_font_family": "ZedMono Nerd Font",
+  "buffer_font_family": "ZedMono Nerd Font",
   "base_keymap": "Zed",
   "session": {
     "trust_all_worktrees": true
@@ -54,8 +58,9 @@
     "delay_ms": 500
   },
   "terminal": {
+    "font_size": 17.0,
     "font_sie": 15.0,
-    "font_family": "JetBrainsMono Nerd Font Mono",
+    "font_family": "ZedMono Nerd Font",
     "shell": {
       "program": "pwsh.exe"
     }
@@ -74,11 +79,13 @@
     },
     "Claude Code (Empresa)": {
       "default_config_options": {
+        "model": "sonnet",
+        "fast": false,
         "effort": "medium",
         "mode": "default"
       },
       "type": "custom",
-      "command": "C:\\Users\\miniape\\AppData\\Local\\mise\\installs\\node\\24.19.0\\node.exe",
+      "command": "C:\\Users\\miniape\\AppData\\Local\\mise\\installs\\node\\latest\\node.exe",
       "args": [
         "C:\\Users\\miniape\\AppData\\Local\\Zed\\external_agents\\registry\\npx\\claude-acp\\node_modules\\@agentclientprotocol\\claude-agent-acp\\dist\\index.js"
       ],
@@ -108,8 +115,8 @@
     "light": "Zed (Default)",
     "dark": "Zed (Default)"
   },
-  "ui_font_size": 15.0,
-  "buffer_font_size": 15,
+  "ui_font_size": 17.0,
+  "buffer_font_size": 17.0,
   "theme": {
     "mode": "system",
     "light": "One Light",

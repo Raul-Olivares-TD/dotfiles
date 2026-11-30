@@ -9,8 +9,10 @@ Import-Module Terminal-Icons
 
 # PSReadLine (Autocompletado con flecha derecha tipo Zsh / Fish)
 Import-Module PSReadLine
-Set-PSReadLineOption -PredictionSource History
-Set-PSReadLineOption -PredictionViewStyle ListView
+if ([Environment]::UserInteractive -and -not [Console]::IsOutputRedirected) {
+    Set-PSReadLineOption -PredictionSource History
+    Set-PSReadLineOption -PredictionViewStyle ListView
+}
 Set-PSReadLineOption -EditMode Windows
 
 
