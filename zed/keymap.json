@@ -49,7 +49,11 @@
       "space j": "vim::EndOfDocument",
 
       // Seleccionar todo el archivo
-      "space v a": "editor::SelectAll"
+      "space v a": "editor::SelectAll",
+
+     // Mover el cursor arriba o abajo duplicándolo
+      "shift-k": "editor::AddSelectionAbove",
+      "shift-j": "editor::AddSelectionBelow"
     }
   },
 
