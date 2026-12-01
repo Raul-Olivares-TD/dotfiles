@@ -20,10 +20,10 @@
   },
 
   // ==========================================
-  // ATAJOS CON LÍDER EN PANELES (Tree, IA, Git)
+  // ATAJOS CON LÍDER EN PANELES (Tree, IA, Git - sin bloquear escritura)
   // ==========================================
   {
-    "context": "Dock && !Terminal",
+    "context": "Dock && !Terminal && !Editor",
     "bindings": {
       "space": null,
       "space e": "project_panel::ToggleFocus",
@@ -32,6 +32,7 @@
       "space w q": "workspace::CloseAllDocks"
     }
   },
+
 
   // ==========================================
   // MODO NORMAL Y VISUAL (Navegación y Edición)
