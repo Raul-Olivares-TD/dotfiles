@@ -9,9 +9,17 @@
   {
     "context": "Workspace",
     "bindings": {
-      // "shift shift": "file_finder::Toggle"
-    },
+      // Saltar entre cualquier panel (Código, Tree, Terminal, IA) desde donde estés
+      "ctrl-h": "workspace::ActivatePaneLeft",
+      "ctrl-j": "workspace::ActivatePaneDown",
+      "ctrl-k": "workspace::ActivatePaneUp",
+      "ctrl-l": "workspace::ActivatePaneRight",
+
+      // Atajo rápido para abrir/enfocar la IA desde cualquier lado (ej. Ctrl+Alt+A o cambia a tu gusto)
+      "space a a": "agent::ToggleFocus"
+    }
   },
+
   {
     "context": "Editor && vim_mode == insert",
     "bindings": {
@@ -62,9 +70,9 @@
       "space g b": "git::Blame",
       "space g d": "git::Diff",
 
-      // Buscar y reemplazar en proyecto (GrugFar equivalents)
-      "space s r": "pane::DeploySearch",
-      "space s w": ["pane::DeploySearch", { "replace_enabled": true }],
+      // Buscar en archivo actual y reemplazar en proyecto
+      "space s f": "buffer_search::Deploy",
+      "space s r": ["pane::DeploySearch", { "replace_enabled": true }],
 
       // Formatear archivo (Conform)
       "space c f": "editor::Format",
@@ -105,9 +113,10 @@
       "shift-tab": "editor::Outdent",
       "ctrl-/": "editor::ToggleComments",
       "ctrl-_": "editor::ToggleComments",
+
       // Ramas y Gráfico de Git
       "space g s": "git::Switch",
-      "space g l": "git_graph::Open",
+      "space g l": "git_graph::Open"
     }
   },
 
@@ -147,5 +156,4 @@
       "escape escape": "terminal::ToggleViMode"
     }
   }
-
 ]
