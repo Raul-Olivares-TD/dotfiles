@@ -6,25 +6,31 @@
 // To see the default key bindings run `zed: open default keymap`
 // from the command palette.
 [
+  // ==========================================
+  // NAVEGACIÓN GLOBAL ENTRE PANELES (Desde cualquier lugar)
+  // ==========================================
   {
     "context": "Workspace",
     "bindings": {
-      // Saltar entre cualquier panel (Código, Tree, Terminal, IA) desde donde estés
       "ctrl-h": "workspace::ActivatePaneLeft",
       "ctrl-j": "workspace::ActivatePaneDown",
       "ctrl-k": "workspace::ActivatePaneUp",
-      "ctrl-l": "workspace::ActivatePaneRight",
-
-      // Atajo rápido para abrir/enfocar la IA desde cualquier lado (ej. Ctrl+Alt+A o cambia a tu gusto)
-      "space a a": "agent::ToggleFocus"
+      "ctrl-l": "workspace::ActivatePaneRight"
     }
   },
 
+  // ==========================================
+  // ATAJOS CON LÍDER EN PANELES (Tree, IA, Git)
+  // ==========================================
   {
-    "context": "Editor && vim_mode == insert",
+    "context": "Dock && !Terminal",
     "bindings": {
-      // "j k": "vim::NormalBefore"
-    },
+      "space": null,
+      "space e": "project_panel::ToggleFocus",
+      "space t t": "terminal_panel::ToggleFocus",
+      "space a a": "agent::ToggleFocus",
+      "space w q": "workspace::CloseAllDocks"
+    }
   },
 
   // ==========================================
@@ -61,6 +67,9 @@
       "space e": "project_panel::ToggleFocus",
       "-": "project_panel::ToggleFocus",
 
+      // Agente IA
+      "space a a": "agent::ToggleFocus",
+
       // Git (Gitsigns & Diffview equivalents)
       "] c": "editor::GoToHunk",
       "[ c": "editor::GoToPreviousHunk",
@@ -96,12 +105,6 @@
       "space w h": "pane::SplitDown",
       "space w q": "pane::CloseActiveItem",
       "space w o": "workspace::CloseInactiveTabsAndPanes",
-
-      // Moverse entre ventanas
-      "ctrl-h": "workspace::ActivatePaneLeft",
-      "ctrl-j": "workspace::ActivatePaneDown",
-      "ctrl-k": "workspace::ActivatePaneUp",
-      "ctrl-l": "workspace::ActivatePaneRight",
 
       // Mover y duplicar líneas
       "alt-j": "editor::MoveLineDown",
@@ -147,13 +150,26 @@
   },
 
   // ==========================================
-  // TERMINAL
+  // TERMINAL (Activar modo normal con Esc Esc)
   // ==========================================
   {
     "context": "Terminal",
     "bindings": {
-      "escape": ["terminal::SendText", "\u001b"],
       "escape escape": "terminal::ToggleViMode"
+    }
+  },
+
+  // ==========================================
+  // TERMINAL EN MODO NORMAL (Vi Mode)
+  // ==========================================
+  {
+    "context": "Terminal && vi_mode",
+    "bindings": {
+      "space": null,
+      "space e": "project_panel::ToggleFocus",
+      "space t t": "terminal_panel::ToggleFocus",
+      "space a a": "agent::ToggleFocus",
+      "space w q": "pane::CloseActiveItem"
     }
   }
 ]
