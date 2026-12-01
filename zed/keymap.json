@@ -51,9 +51,9 @@
       // Seleccionar todo el archivo
       "space v a": "editor::SelectAll",
 
-     // Mover el cursor arriba o abajo duplicándolo
-      "shift-k": "editor::AddSelectionAbove",
-      "shift-j": "editor::AddSelectionBelow"
+      // Añadir cursores arriba o abajo
+      "ctrl-shift-k": "editor::AddSelectionAbove",
+      "ctrl-shift-j": "editor::AddSelectionBelow"
     }
   },
 
@@ -175,6 +175,19 @@
       "space t t": "terminal_panel::ToggleFocus",
       "space a a": "agent::ToggleFocus",
       "space w q": "pane::CloseActiveItem"
+    }
+  },
+
+  // ==========================================
+  // FORZAR MOVIMIENTO ENTRE PANELES (Sobrescribe defaults como ctrl-l)
+  // ==========================================
+  {
+    "context": "Editor || ProjectPanel || Terminal",
+    "bindings": {
+      "ctrl-h": "workspace::ActivatePaneLeft",
+      "ctrl-j": "workspace::ActivatePaneDown",
+      "ctrl-k": "workspace::ActivatePaneUp",
+      "ctrl-l": "workspace::ActivatePaneRight"
     }
   }
 ]
