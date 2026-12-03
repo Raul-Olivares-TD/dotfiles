@@ -51,6 +51,9 @@
       // Seleccionar todo el archivo
       "space v a": "editor::SelectAll",
 
+      // Numeros relativos y absolutos
+      "m": "editor::ToggleRelativeLineNumbers",
+
       // Añadir cursores arriba o abajo
       "ctrl-shift-k": "editor::AddSelectionAbove",
       "ctrl-shift-j": "editor::AddSelectionBelow"
