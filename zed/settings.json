@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "autosave": "on_focus_change",
   "restore_on_startup": "none",
   "cli_default_open_behavior": "new_window",
   "agent_buffer_font_size": 14.0,
@@ -21,17 +22,17 @@
     "git_status": true
   },
   "collaboration_panel": {
-    "dock": "left"
+    "dock": "right"
   },
   "outline_panel": {
-    "dock": "left"
+    "dock": "right"
   },
   "git_panel": {
     "fallback_branch_name": "main",
-    "dock": "left"
+    "dock": "right"
   },
   "project_panel": {
-    "dock": "left"
+    "dock": "right"
   },
   "git": {
     "disable_git": false,
@@ -69,7 +70,7 @@
     "threads_sidebar": {
       "position": "left"
     },
-    "dock": "right",
+    "dock": "left",
     "single_file_review": true,
     "expand_edit_card": true
   },
@@ -82,7 +83,7 @@
         "model": "sonnet",
         "fast": false,
         "effort": "medium",
-        "mode": "default"
+        "mode": "bypassPermissions"
       },
       "type": "custom",
       "command": "C:\\Users\\miniape\\AppData\\Local\\mise\\installs\\node\\latest\\node.exe",
